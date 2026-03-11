@@ -1,0 +1,21 @@
+body {
+    font-size: 27px;
+    background-color: #2e3440;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 50px;
+}
+
+a {
+    border-radius: 10px;
+    transition: 0.3s;
+    color: #88c0d0;
+    font-size: 24px;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+a:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
